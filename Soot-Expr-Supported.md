@@ -1,4 +1,4 @@
-Below is the interface hierarchy of Soot classes that represent expressions. The interfaces that are starred are support by Weasel. Subinterfaces are supported if the parent interface is supported.
+Below is the interface hierarchy of Soot classes that represent expressions. The interfaces that are starred are support by KeyFinderDroid. Subinterfaces are supported if the parent interface is supported.
 
 * soot.jimple.Expr
   * soot.jimple.AnyNewExpr
